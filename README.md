@@ -38,7 +38,7 @@ Installation
 
 Create ".streamlit/secrets.toml" and add:
 
-"GEMINI_API_KEY = "AQ.Ab8RN6Ig4TsGldngIW- NhW1P4jTwnTNy6Xz00aBeauiHPNUq4A"
+"GEMINI_API_KEY = "YOUR_GEMINI_API_KEY"
 
 5. Run the application:
    
