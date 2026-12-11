@@ -26,7 +26,7 @@ Installation
 
 1. Clone this repository:
    
-   "git clone YOUR_GITHUB_REPOSITORY_URL"
+   "git clone YOUR_GITHUB_REPOSITORY_URL" -  https://github.com/nursingstar36-cmyk/ai_pdf_chatbot/edit/main/README.md
 
 2. Open the project folder.
 
@@ -38,7 +38,7 @@ Installation
 
 Create ".streamlit/secrets.toml" and add:
 
-"GEMINI_API_KEY = "YOUR_GEMINI_API_KEY""
+"GEMINI_API_KEY = "AQ.Ab8RN6Ig4TsGldngIW- NhW1P4jTwnTNy6Xz00aBeauiHPNUq4A"
 
 5. Run the application:
    
