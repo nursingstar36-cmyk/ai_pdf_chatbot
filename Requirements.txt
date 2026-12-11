@@ -1,0 +1,5 @@
+Flask
+google-genai
+PyMuPDF
+scikit-learn
+gunicorn
