@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI PDF Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <h2>PDF Assistant</h2>
+
+        <button id="newChatBtn" class="new-chat">
+            + New Chat
+        </button>
+
+        <h3>Chat History</h3>
+        <div id="chatHistory" class="chat-history">
+            <p>Loading conversations...</p>
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header>
+            <h1>AI PDF Chatbot</h1>
+            <p>Upload a PDF and ask questions about it.</p>
+        </header>
+
+        <section class="upload-section">
+            <label for="pdfFile">Upload your PDF</label>
+
+            <input
+                type="file"
+                id="pdfFile"
+                accept=".pdf,application/pdf"
+            >
+
+            <button id="uploadBtn">Upload PDF</button>
+
+            <p id="uploadStatus"></p>
+        </section>
+
+        <section class="chat-section">
+
+            <div id="chatMessages" class="messages">
+                <div class="welcome">
+                    <h2>Welcome!</h2>
+                    <p>Upload a PDF to start asking questions.</p>
+                </div>
+            </div>
+
+            <form id="questionForm" class="question-form">
+
+                <input
+                    type="text"
+                    id="questionInput"
+                    placeholder="Ask a question about your PDF..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="sendBtn">
+                    Send
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
