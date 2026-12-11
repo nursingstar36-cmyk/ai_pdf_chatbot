@@ -37,8 +37,7 @@ Installation
 4. Configure your Gemini API key using Streamlit secrets.
 
 Create ".streamlit/secrets.toml" and add:
-
-"GEMINI_API_KEY = "YOUR_GEMINI_API_KEY"
+GEMINI_API_KEY = "YOUR_GEMINI_API_KEY"
 
 5. Run the application:
    
