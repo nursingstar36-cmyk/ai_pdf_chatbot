@@ -1,5 +1,7 @@
-
+Flask
 streamlit
-pymupdf
-scikit-learn
 google-genai
+PyMuPDF
+scikit-learn
+gunicorn
+supabase
