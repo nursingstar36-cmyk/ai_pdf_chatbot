@@ -26,7 +26,7 @@ Installation
 
 1. Clone this repository:
    
-   "git clone YOUR_GITHUB_REPOSITORY_URL" -  https://github.com/nursingstar36-cmyk/ai_pdf_chatbot/edit/main/README.md
+   "git clone YOUR_GITHUB_REPOSITORY_URL" - https://github.com/nursingstar36-cmyk/ai_pdf_chatbot/edit/main/README.
 
 2. Open the project folder.
 
