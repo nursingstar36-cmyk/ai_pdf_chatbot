@@ -5,7 +5,7 @@ import hashlib
 from datetime import datetime, timezone
 
 import fitz
-from flask import Flask, request, jsonify
+from flask import Flask, request, jsonify, render_template
 from google import genai
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
@@ -67,7 +67,9 @@ def split_text(text, chunk_size=1000, overlap=150):
 
     return chunks
 
-
+@app.route("/")
+def home():
+    return render_template("index.html")
 @app.route("/api/health", methods=["GET"])
 def health():
     return jsonify({
