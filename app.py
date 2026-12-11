@@ -2,7 +2,6 @@
 import streamlit as st
 import fitz
 from google import genai
-from google.colab import userdata
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
@@ -14,7 +13,7 @@ st.set_page_config(
 st.title("📄 AI PDF Chatbot")
 st.write("Upload a PDF and ask questions about its content.")
 
-api_key = userdata.get("GEMINI_API_KEY")
+api_key = st.secrets["GEMINI_API_KEY"]
 client = genai.Client(api_key=api_key)
 
 uploaded_file = st.file_uploader(
