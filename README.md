@@ -1,60 +1,117 @@
-                                                                    #AI PDF Chatbot
+📄 AI PDF Chatbot – Flask API & Gemini AI
 
+An AI-powered PDF chatbot that allows users to upload PDF documents, ask questions, and receive intelligent answers based on the document's content.
 
-An AI-powered PDF question-answering application that allows users to upload PDF documents and ask questions about their content.
+Built using Python, Flask, Google Gemini AI, PyMuPDF, and SQLite.
 
-Features
+🚀 Live Demo
 
-- Upload PDF documents.
-- Extract text from PDFs.
-- Split document text into smaller chunks.
-- Search for relevant information using TF-IDF.
-- Generate answers using Google Gemini AI.
-- Interactive chat interface.
-- Answers based only on the uploaded PDF context.
-- Handles invalid and unreadable PDFs.
+Try the application here:
 
-Technologies Used
+👉 https://ai-pdf-chatbot-2-jq10.onrender.com
 
-- Python
-- Streamlit
-- PyMuPDF
-- Scikit-learn
-- Google Gemini API
+✨ Features
 
-Installation
+- 📁 PDF document uploading
+- 🤖 AI-powered question answering using Google Gemini
+- 🔍 Intelligent document retrieval using TF-IDF and Cosine Similarity
+- 📖 PDF text extraction using PyMuPDF
+- 🖼️ OCR support for scanned PDF documents
+- 💬 Interactive document-based conversations
+- 💾 Chat history management using SQLite
+- 🔌 Flask-based REST API backend
+- 📚 Support for large PDF documents (deployment configuration dependent)
 
-1. Clone this repository:
-   
-   "git clone YOUR_GITHUB_REPOSITORY_URL" - git clone https://github.com/nursingstar36-cmyk/ai_pdf_chatbot.git
-   
-2. Open the project folder.
+🛠️ Technology Stack
 
-3. Install dependencies:
-   
-   "pip install -r requirements.txt"
+Technology| Purpose
+Python| Core programming language
+Flask| Backend and REST API
+Google Gemini AI| AI-generated responses
+PyMuPDF| PDF text extraction
+Scikit-learn| TF-IDF and similarity search
+SQLite| Chat history and data storage
+OCR / Tesseract| Scanned document text recognition
+Render| Cloud deployment
 
-4. Configure your Gemini API key using Streamlit secrets.
+⚙️ How It Works
 
-Create ".streamlit/secrets.toml" and add:
-GEMINI_API_KEY = "YOUR_GEMINI_API_KEY"
+1. User uploads a PDF document.
+2. The backend extracts text from the PDF.
+3. OCR is used when scanned-document processing is required.
+4. Extracted text is processed into smaller chunks.
+5. TF-IDF and Cosine Similarity help retrieve relevant document content.
+6. Relevant context is sent to Gemini AI.
+7. Gemini generates an answer based on the document.
+8. Chat history can be stored and managed using SQLite.
 
-5. Run the application:
-   
-   "streamlit run app.py"
+🧪 How to Test
 
-Usage
-
-1. Open the application.
+1. Open the live demo:
+   https://ai-pdf-chatbot-2-jq10.onrender.com
 2. Upload a PDF document.
-3. Wait for the document to be processed.
-4. Ask questions using the chat box.
-5. Receive answers based on the uploaded PDF.
+3. Wait for processing to complete.
+4. Ask questions about the uploaded document.
+5. Review the generated answers.
 
-Security
+Tip: Start with a small text-based PDF for your first test.
 
-Never publish your Gemini API key in the repository or share it publicly.
+💻 Run Locally
 
-Project Purpose
+1. Clone the repository
 
-This project demonstrates PDF text extraction, document search, AI-powered question answering, and web application development.
+git clone https://github.com/nursingstar36-cmyk/ai_pdf_chatbot.git
+
+2. Enter the project directory
+
+cd ai_pdf_chatbot
+
+3. Install dependencies
+
+pip install -r requirements.txt
+
+4. Configure environment variables
+
+Create a ".env" file and add your Gemini API key:
+
+GEMINI_API_KEY=your_gemini_api_key
+
+Never publish your actual API key on GitHub.
+
+5. Start the Flask application
+
+python app.py
+
+Open your local application using the host and port configured in your Flask application.
+
+🔐 Security
+
+- API keys should be stored securely in environment variables.
+- Do not commit secret credentials to GitHub.
+- Configure production deployment settings appropriately.
+
+🎯 Project Purpose
+
+This project demonstrates practical development skills in:
+
+- Python backend development
+- Flask REST API development
+- AI integration
+- PDF processing and document retrieval
+- OCR integration
+- Database management
+- Cloud application deployment
+
+👨‍💻 Developer
+
+Python | Flask | AI Application Development
+
+GitHub: https://github.com/nursingstar36-cmyk
+
+Live Project: https://ai-pdf-chatbot-2-jq10.onrender.com
+
+---
+
+⭐ If you find this project interesting, consider starring the repository!
+
+Interested in AI chatbot development or PDF automation? Feel free to connect.
