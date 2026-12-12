@@ -1,7 +1,1 @@
-Flask
-streamlit
-google-genai
-PyMuPDF
-scikit-learn
-gunicorn
-supabase
+
